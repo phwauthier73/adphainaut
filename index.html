@@ -1,333 +1,276 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ADP Hainaut | Association des professionnels RH</title>
-    <meta
-      name="description"
-      content="ADP Hainaut rassemble les professionnels des ressources humaines autour d'echanges confidentiels, d'activites et de rencontres en Hainaut."
-    >
-    <link rel="preload" href="assets/images/hero-adp-hainaut.png" as="image">
-    <link rel="preload" href="assets/images/adp-logo-transparent.png" as="image">
-    <link rel="stylesheet" href="assets/css/styles.css">
-  </head>
-  <body>
-    <a class="skip-link" href="#contenu">Aller au contenu</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ADP Hainaut – Test des maquettes graphiques</title>
+  <style>
+    :root {
+      --adp-green: #49a414;
+      --adp-light-green: #b7d916;
+      --adp-yellow: #ffc20a;
+      --adp-blue: #8fd1e8;
+      --adp-dark: #4f5357;
+      --adp-grey: #8f9398;
+      --background: #f7f9f4;
+      --white: #ffffff;
+    }
 
-    <header class="site-header" data-header>
-      <div class="topbar">
-        <p>Association des directeurs et professionnels des ressources humaines du Hainaut</p>
-        <a href="#contact">Nous contacter</a>
-      </div>
+    * {
+      box-sizing: border-box;
+    }
 
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a class="brand" href="#accueil" aria-label="ADP Hainaut - accueil">
-          <img
-            class="brand-logo"
-            src="assets/images/adp-logo-transparent.png"
-            alt="ADP Hainaut - Association des professionnels RH"
-          >
-        </a>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--adp-dark);
+      background:
+        radial-gradient(circle at top left, rgba(255, 194, 10, 0.22), transparent 30%),
+        radial-gradient(circle at top right, rgba(183, 217, 22, 0.25), transparent 32%),
+        linear-gradient(135deg, #ffffff 0%, var(--background) 100%);
+    }
 
-        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-menu-toggle>
-          <span></span>
-          <span></span>
-          <span></span>
-          <span class="sr-only">Ouvrir le menu</span>
-        </button>
+    .page {
+      width: min(1120px, 92vw);
+      margin: 0 auto;
+      padding: 44px 0 56px;
+    }
 
-        <div class="nav-links" id="menu-principal" data-menu>
-          <a href="#association">L'association</a>
-          <a href="#membres">Membres</a>
-          <a href="#agenda">Agenda</a>
-          <a href="#ethique">Table éthique</a>
-          <a href="#contact">Contact</a>
-          <a class="member-link" href="#espace-membres">Espace membres</a>
-        </div>
-      </nav>
+    header {
+      text-align: center;
+      margin-bottom: 42px;
+    }
+
+    .logo {
+      width: min(520px, 88vw);
+      height: auto;
+      margin-bottom: 34px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 999px;
+      color: var(--adp-green);
+      background: rgba(73, 164, 20, 0.10);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 22px auto 14px;
+      max-width: 840px;
+      font-size: clamp(2rem, 4vw, 3.4rem);
+      line-height: 1.05;
+      color: var(--adp-dark);
+    }
+
+    .intro {
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: clamp(1.05rem, 2vw, 1.28rem);
+      line-height: 1.55;
+      color: #62666b;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin: 42px 0;
+    }
+
+    .card {
+      position: relative;
+      overflow: hidden;
+      padding: 30px;
+      border-radius: 28px;
+      background: var(--white);
+      box-shadow: 0 18px 45px rgba(79, 83, 87, 0.12);
+      border: 1px solid rgba(79, 83, 87, 0.08);
+    }
+
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 8px;
+      background: linear-gradient(90deg, var(--adp-yellow), var(--adp-green), var(--adp-blue));
+    }
+
+    .card h2 {
+      margin: 12px 0 10px;
+      font-size: 1.45rem;
+      color: var(--adp-dark);
+    }
+
+    .card p {
+      margin: 0 0 24px;
+      color: #686c71;
+      line-height: 1.5;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0 20px;
+      border-radius: 999px;
+      background: var(--adp-green);
+      color: white;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+      box-shadow: 0 10px 22px rgba(73, 164, 20, 0.22);
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #3c8d0f;
+      box-shadow: 0 14px 28px rgba(73, 164, 20, 0.28);
+    }
+
+    .feedback {
+      margin-top: 16px;
+      padding: 34px;
+      border-radius: 30px;
+      background: linear-gradient(135deg, rgba(73, 164, 20, 0.11), rgba(143, 209, 232, 0.16));
+      border: 1px solid rgba(73, 164, 20, 0.16);
+    }
+
+    .feedback h2 {
+      margin: 0 0 10px;
+      color: var(--adp-dark);
+      font-size: 1.65rem;
+    }
+
+    .feedback p {
+      margin: 0 0 20px;
+      color: #62666b;
+      line-height: 1.5;
+    }
+
+    textarea {
+      width: 100%;
+      min-height: 150px;
+      resize: vertical;
+      padding: 16px;
+      border: 1px solid rgba(79, 83, 87, 0.22);
+      border-radius: 18px;
+      font: inherit;
+      color: var(--adp-dark);
+      background: rgba(255, 255, 255, 0.88);
+      outline: none;
+    }
+
+    textarea:focus {
+      border-color: var(--adp-green);
+      box-shadow: 0 0 0 4px rgba(73, 164, 20, 0.12);
+    }
+
+    .send-row {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-top: 18px;
+    }
+
+    button {
+      min-height: 50px;
+      padding: 0 24px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--adp-yellow);
+      color: #3e3e3e;
+      font: inherit;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 10px 22px rgba(255, 194, 10, 0.25);
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px rgba(255, 194, 10, 0.32);
+    }
+
+    .note {
+      font-size: 0.92rem;
+      color: #71757a;
+    }
+
+    footer {
+      margin-top: 34px;
+      text-align: center;
+      color: var(--adp-grey);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 760px) {
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .card,
+      .feedback {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <img class="logo" src="adp_logo_on_transparent_background.png" alt="Logo ADP Hainaut – Association des professionnels RH" />
+      <div class="badge">Test des maquettes graphiques</div>
+      <h1>Découvrez les propositions pour le futur site de l’ADP Hainaut</h1>
+      <p class="intro">
+        Cette page vous permet d’accéder aux deux maquettes graphiques proposées.
+        Prenez quelques minutes pour les parcourir, comparer l’ergonomie, le style visuel
+        et la clarté des contenus, puis partagez votre feedback.
+      </p>
     </header>
 
-    <main id="contenu">
-      <section class="hero section-band" id="accueil">
-        <div class="hero-media" aria-hidden="true">
-          <img src="assets/images/hero-adp-hainaut.png" alt="">
-        </div>
-        <div class="hero-content">
-          <p class="eyebrow">Réseau professionnel RH</p>
-          <h1>Un espace d'échange pour les responsables RH du Hainaut</h1>
-          <p class="hero-copy">
-            ADP Hainaut rassemble les professionnels des ressources humaines autour de rencontres,
-            de réflexions partagées et d'un dialogue confidentiel sur les enjeux sociaux et humains.
-          </p>
-          <div class="hero-actions" aria-label="Actions principales">
-            <a class="button button-primary" href="#agenda">Voir l'agenda</a>
-            <a class="button button-secondary" href="#association">Découvrir l'association</a>
-          </div>
-        </div>
-        <div class="hero-status" aria-label="Actualité mise en avant">
-          <span>À la une</span>
-          <strong>Rencontres, conférences et échanges entre membres</strong>
-          <a href="#agenda">Consulter les prochains rendez-vous</a>
-        </div>
-      </section>
+    <section class="cards" aria-label="Accès aux maquettes">
+      <article class="card">
+        <h2>Maquette Claude</h2>
+        <p>Une proposition graphique standalone à tester en conditions de navigation.</p>
+        <a class="button" href="NouveauSiteADP_Claude.html">Tester cette maquette</a>
+      </article>
 
-      <section class="intro section-inner" aria-labelledby="intro-title">
-        <div>
-          <p class="eyebrow">Mission</p>
-          <h2 id="intro-title">Une association utile, lisible et proche de ses membres</h2>
-        </div>
-        <p>
-          La nouvelle présentation met l'accent sur la clarté : comprendre rapidement la mission,
-          accéder aux informations membres, repérer les événements et garder une administration Joomla simple.
-        </p>
-      </section>
+      <article class="card">
+        <h2>Maquette Codex</h2>
+        <p>Une seconde proposition standalone pour comparer l’approche visuelle et l’expérience utilisateur.</p>
+        <a class="button" href="adp-hainaut-standalone-Codex.html">Tester cette maquette</a>
+      </article>
+    </section>
 
-      <section class="section-band light" id="association" aria-labelledby="association-title">
-        <div class="section-inner split">
-          <div class="section-heading">
-            <p class="eyebrow">L'association</p>
-            <h2 id="association-title">Mission et activités</h2>
-            <p>
-              Un cadre professionnel pour échanger entre pairs, partager des expériences concrètes
-              et nourrir une réflexion commune sur les pratiques RH.
-            </p>
-          </div>
+    <section class="feedback" aria-label="Feedback des testeurs">
+      <h2>Votre feedback</h2>
+      <p>
+        Indiquez ce que vous appréciez, ce qui vous semble moins clair, et la maquette qui vous paraît la plus adaptée
+        pour l’ADP Hainaut.
+      </p>
 
-          <div class="feature-grid">
-            <article class="feature-card">
-              <span class="icon-circle" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M8 11a4 4 0 1 1 8 0v1h1a3 3 0 0 1 3 3v4H4v-4a3 3 0 0 1 3-3h1v-1Zm2 1h4v-1a2 2 0 1 0-4 0v1Z"/></svg>
-              </span>
-              <h3>Échanges entre professionnels</h3>
-              <p>Des rencontres pour partager pratiques, expériences et points de vigilance du terrain.</p>
-            </article>
-            <article class="feature-card">
-              <span class="icon-circle" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M5 4h14v16H5V4Zm2 2v12h10V6H7Zm2 2h6v2H9V8Zm0 4h6v2H9v-2Z"/></svg>
-              </span>
-              <h3>Information et veille</h3>
-              <p>Des contenus structurés pour suivre les sujets sociaux, humains et organisationnels.</p>
-            </article>
-            <article class="feature-card">
-              <span class="icon-circle" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 3 4 7v6c0 4 3.4 7 8 8 4.6-1 8-4 8-8V7l-8-4Zm0 2.2L18 8v5c0 2.8-2.2 5-6 5.9C8.2 18 6 15.8 6 13V8l6-2.8Z"/></svg>
-              </span>
-              <h3>Cadre confidentiel</h3>
-              <p>Un climat de confiance pour aborder les questions sensibles avec recul et respect.</p>
-            </article>
-            <article class="feature-card">
-              <span class="icon-circle" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M7 3h2v2h6V3h2v2h3v16H4V5h3V3Zm11 8H6v8h12v-8ZM6 9h12V7H6v2Z"/></svg>
-              </span>
-              <h3>Rencontres régulières</h3>
-              <p>Un agenda clair pour suivre les séances, conférences, visites et moments d'échange.</p>
-            </article>
-          </div>
-        </div>
-      </section>
+      <form action="mailto:philippe@wauthier.com" method="post" enctype="text/plain">
+        <label for="commentaire">Commentaire</label>
+        <textarea id="commentaire" name="Feedback maquettes ADP Hainaut" placeholder="Votre avis sur les maquettes..."></textarea>
 
-      <section class="section-inner" id="membres" aria-labelledby="membres-title">
-        <div class="section-heading narrow">
-          <p class="eyebrow">Membres</p>
-          <h2 id="membres-title">Un réseau d'acteurs RH du territoire</h2>
-          <p>
-            La rubrique membres peut conserver les listes existantes tout en gagnant en lisibilité :
-            filtres, cartes sobres, accès rapide au règlement intérieur et conditions d'adhésion.
-          </p>
+        <div class="send-row">
+          <button type="submit">Envoyer le feedback</button>
+          <span class="note">Le bouton ouvre le client mail du testeur pour envoyer le commentaire.</span>
         </div>
+      </form>
+    </section>
 
-        <div class="member-layout">
-          <article class="panel strong-panel">
-            <h3>Devenir membre</h3>
-            <p>
-              Une entrée dédiée permet de présenter clairement les conditions, les bénéfices et les démarches,
-              sans alourdir la page principale.
-            </p>
-            <a class="text-link" href="#contact">Demander une information</a>
-          </article>
-          <article class="panel">
-            <h3>Ressources membres</h3>
-            <ul class="clean-list">
-              <li>Règlement intérieur</li>
-              <li>Informations administratives</li>
-              <li>Accès aux documents partagés</li>
-              <li>Connexion à l'espace réservé</li>
-            </ul>
-          </article>
-          <article class="panel">
-            <h3>Structure</h3>
-            <p>
-              La composition du bureau et les fonctions peuvent être affichées dans une grille simple,
-              plus facile à maintenir depuis Joomla.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section-band muted" id="agenda" aria-labelledby="agenda-title">
-        <div class="section-inner">
-          <div class="section-title-row">
-            <div>
-              <p class="eyebrow">Agenda</p>
-              <h2 id="agenda-title">Prochains rendez-vous</h2>
-            </div>
-            <div class="segment-control" aria-label="Filtrer l'agenda">
-              <button class="is-active" type="button" data-filter="all">Tout</button>
-              <button type="button" data-filter="rencontre">Rencontres</button>
-              <button type="button" data-filter="ethique">Éthique</button>
-            </div>
-          </div>
-
-          <div class="event-grid" data-events>
-            <article class="event-card" data-category="rencontre">
-              <time datetime="2026-09-17">
-                <span>17</span>
-                Sep.
-              </time>
-              <div>
-                <p class="event-kind">Rencontre</p>
-                <h3>Séance de rentrée ADP Hainaut</h3>
-                <p>Accueil, échanges d'actualité RH et présentation du programme.</p>
-                <a href="#contact">Informations pratiques</a>
-              </div>
-            </article>
-            <article class="event-card" data-category="ethique">
-              <time datetime="2026-10-08">
-                <span>08</span>
-                Oct.
-              </time>
-              <div>
-                <p class="event-kind">Table éthique</p>
-                <h3>Discussion thématique confidentielle</h3>
-                <p>Un format court pour aborder une situation RH sensible entre pairs.</p>
-                <a href="#ethique">Voir la table éthique</a>
-              </div>
-            </article>
-            <article class="event-card" data-category="rencontre">
-              <time datetime="2026-11-19">
-                <span>19</span>
-                Nov.
-              </time>
-              <div>
-                <p class="event-kind">Conférence</p>
-                <h3>Actualités sociales et pratiques RH</h3>
-                <p>Un point de veille avec échanges sur les impacts concrets pour les organisations.</p>
-                <a href="#contact">Préparer sa participation</a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section-inner ethical-section" id="ethique" aria-labelledby="ethique-title">
-        <div class="section-heading">
-          <p class="eyebrow">Table éthique</p>
-          <h2 id="ethique-title">Un espace de réflexion sécurisé</h2>
-          <p>
-            La table éthique reste une rubrique distincte, avec un accès clair depuis le menu principal
-            et un format de page qui valorise le cadre, les principes et les modalités.
-          </p>
-        </div>
-        <div class="principles">
-          <article>
-            <span>01</span>
-            <h3>Confidentialité</h3>
-            <p>Des échanges protégés pour permettre une parole professionnelle responsable.</p>
-          </article>
-          <article>
-            <span>02</span>
-            <h3>Regards croisés</h3>
-            <p>Un dispositif qui aide à analyser les situations avec recul et pluralité.</p>
-          </article>
-          <article>
-            <span>03</span>
-            <h3>Utilité concrète</h3>
-            <p>Des repères pour aider les responsables RH dans leurs arbitrages quotidiens.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section-band dark" id="espace-membres" aria-labelledby="login-title">
-        <div class="section-inner login-layout">
-          <div>
-            <p class="eyebrow">Espace membres</p>
-            <h2 id="login-title">Un accès réservé plus visible et plus simple</h2>
-            <p>
-              La connexion reste disponible, mais elle devient un point d'entrée clair,
-              sans gêner la lecture des pages publiques.
-            </p>
-          </div>
-          <form class="login-card" aria-label="Connexion à l'espace membres">
-            <label>
-              Identifiant
-              <input type="text" name="username" autocomplete="username">
-            </label>
-            <label>
-              Mot de passe
-              <input type="password" name="password" autocomplete="current-password">
-            </label>
-            <button class="button button-primary" type="button">Se connecter</button>
-            <a href="#contact">Mot de passe oublié ?</a>
-          </form>
-        </div>
-      </section>
-
-      <section class="section-inner contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="section-heading">
-          <p class="eyebrow">Contact</p>
-          <h2 id="contact-title">Une prise de contact directe</h2>
-          <p>
-            La page contact peut rester volontairement simple : coordonnées, demande d'information,
-            et orientation vers les bonnes rubriques.
-          </p>
-        </div>
-        <div class="contact-grid">
-          <article class="contact-card">
-            <h3>ADP Hainaut</h3>
-            <p>Association des professionnels RH en Hainaut</p>
-            <a href="mailto:info@adphainaut.com">info@adphainaut.com</a>
-          </article>
-          <form class="contact-form" aria-label="Formulaire de contact">
-            <label>
-              Nom
-              <input type="text" name="name">
-            </label>
-            <label>
-              Email
-              <input type="email" name="email">
-            </label>
-            <label>
-              Message
-              <textarea name="message" rows="4"></textarea>
-            </label>
-            <button class="button button-primary" type="button">Envoyer la demande</button>
-          </form>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="section-inner footer-grid">
-        <div>
-          <a class="brand footer-brand" href="#accueil">
-            <img
-              class="brand-logo"
-              src="assets/images/adp-logo-transparent.png"
-              alt="ADP Hainaut - Association des professionnels RH"
-            >
-          </a>
-          <p>Une modernisation sobre, compatible avec Joomla et pensée pour une transition progressive.</p>
-        </div>
-        <nav aria-label="Navigation de pied de page">
-          <a href="#association">L'association</a>
-          <a href="#membres">Membres</a>
-          <a href="#agenda">Agenda</a>
-          <a href="#contact">Contact</a>
-        </nav>
-      </div>
+    <footer>
+      ADP Hainaut · Association des professionnels RH
     </footer>
-
-    <script src="assets/js/app.js"></script>
-  </body>
+  </main>
+</body>
 </html>
